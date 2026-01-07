@@ -1,0 +1,15 @@
+*{
+    background-color: antiquewhite;
+}
+#box
+{
+   background-color: rgb(215, 131, 288);
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+#div1
+{
+    color: aquamarine;
+    font-size: medium;
+}
